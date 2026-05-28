@@ -1,0 +1,9 @@
+target/
+*.jar
+*.class
+gastos.db
+instalador/
+controle-gastos-instalador.zip
+.idea/
+*.iml
+.vscode/
