@@ -3,7 +3,7 @@
 Aplicação desktop em Java para controle de gastos pessoais com salvamento em banco de dados SQLite.
 
 **Autor:** Eduardo Henrique Dos Santos  
-**Disciplina:** Programação de Sistemas Distribuídos  
+**Disciplina:** Segurança e Auditoria de Sistemas   
 **Ferramenta IA utilizada:** Claude (Anthropic)
 
 ---
